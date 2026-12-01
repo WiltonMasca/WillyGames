@@ -1,0 +1,27 @@
+:root{font-family:'Trebuchet MS',system-ui,sans-serif;color:#243d37;background:#f8f6eb}*{box-sizing:border-box}body{margin:0}header{padding:20px max(20px,calc((100vw - 1080px)/2));display:flex;align-items:center;gap:16px;background:#fffdf5;border-bottom:1px solid #d3ddcd}.brand{font-size:27px;font-weight:800}.badge{padding:6px 12px;border-radius:20px;background:#f3dfaa;font-size:14px}main{max-width:1080px;margin:34px auto;padding:0 20px}.card{padding:28px;border:1px solid #c4d4be;background:#fffdf5;border-radius:24px;box-shadow:0 8px 24px #1b40200a}.login{max-width:480px;margin:auto}h1{font-size:30px;margin:0 0 14px}h2{font-size:21px;margin-top:0}p{line-height:1.5}.muted{color:#567065}label{display:grid;gap:8px;font-weight:bold;margin:20px 0}input,select,button{font:inherit;min-height:48px;border-radius:13px}input,select{width:100%;padding:10px 12px;border:1px solid #adc3aa;background:white}button{padding:10px 17px;background:#2c6651;color:white;border:1px solid #2c6651;cursor:pointer;font-weight:bold}button:disabled{opacity:.55;cursor:wait}.secondary{background:transparent;color:#264f40;border-color:#aac09f}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.error{color:#a82c31;min-height:1.5em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.number{font-size:40px;display:block;margin:6px 0}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.table-wrap{overflow:auto;margin-top:24px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:12px;border-bottom:1px solid #dee6d6}.qr{display:block;width:230px;max-width:100%;margin:20px auto;background:white}.code{letter-spacing:7px;text-align:center;font-size:27px}#notice{max-width:1080px;margin:15px auto;padding:0 20px}a{color:#235f48}button:focus-visible,input:focus-visible{outline:3px solid #c488fb;outline-offset:3px}@media(max-width:480px){.card{padding:22px}header{padding:15px 20px}.brand{font-size:23px}.toolbar{align-items:flex-start;flex-direction:column}main{margin-top:22px}}
+
+.admin{margin-top:24px}.editor{border-top:1px solid #c4d4be;margin-top:24px;padding-top:18px;max-width:560px}code{font-size:17px;font-weight:bold;letter-spacing:1px}#admin-message{font-weight:bold;overflow-wrap:anywhere}
+
+.confirm{display:flex;align-items:center;font-weight:normal}.confirm input{width:24px;min-height:24px;flex-shrink:0}details{margin:18px 0}summary{cursor:pointer;font-weight:bold}
+
+#online-game{width:100%;height:80vh;min-height:520px;border:0;border-radius:20px;background:#fffdf5}body:has(#online-game) main{max-width:1400px}#save-status{font-weight:bold}
+
+label:has(input[type="checkbox"]){display:flex;align-items:center;gap:12px;margin:12px 0}
+input[type="checkbox"]{width:24px;height:24px;min-height:24px;flex:none;accent-color:#3155bc}
+.student-shell{background:#eaf4ff;color:#203a68}
+.student-shell main{max-width:1400px;margin:16px auto;padding:0 12px}
+.student-shell main.game-shell{max-width:none;margin:0;padding:0;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.student-shell:has(#online-game) main.game-shell{max-width:none;width:100%}
+.playbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:2px solid #b7d9ef;flex:none}
+.playbar #save-status{margin:0;font-size:15px;flex:1;text-align:center;color:#22624c}
+.playbar #save-status[data-state="conflict"],.playbar #save-status[data-state="auth"]{color:#a82c31}
+.game-help{position:relative;margin:0}
+.game-help summary{min-height:48px;padding:13px 16px;border-radius:14px;background:#eef1ff;color:#263d78}
+.help-content{position:absolute;z-index:20;right:0;top:55px;width:min(440px,calc(100vw - 24px));max-height:75vh;overflow:auto;background:white;border:2px solid #b9cdec;border-radius:20px;padding:22px;box-shadow:0 12px 30px #183b6833}
+.game-shell #online-game{flex:1;width:100%;height:0;min-height:0;border:0;border-radius:0}
+.student-shell .toolbar{margin:0 0 12px;align-items:center;flex-direction:row}
+.student-shell h1{font-size:clamp(22px,4vw,30px)}
+.student-shell .secondary{background:#fff;color:#263d78;border-color:#b9cdec}
+.roster-help{margin:8px 0;padding:12px;border-radius:16px;background:#fff}
+.roster-help summary{min-height:32px}
+@media(max-width:480px){.playbar{gap:6px;padding:6px}.playbar button{padding:9px 12px}.playbar #save-status{font-size:14px}.student-shell .toolbar button{font-size:14px;padding:8px 12px}.student-shell main{padding:0 8px}}

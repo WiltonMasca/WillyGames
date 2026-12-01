@@ -20,6 +20,10 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.mode !== 'navigate') return;
+  // The classroom app owns a narrower service-worker scope and cache.
+  const target = new URL(event.request.url);
+  const root = new URL(self.registration.scope);
+  if (target.origin !== root.origin || ![root.pathname, new URL(HOME).pathname].includes(target.pathname)) return;
   event.respondWith((async () => {
     try {
       const response = await fetch(event.request);

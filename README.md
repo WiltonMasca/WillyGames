@@ -1,5 +1,13 @@
 # WilyGames — beta para tablets Ceibal
 
+## Versión de aula con sincronización — 01/12/2026
+
+**[Abrir WilyGames para estudiantes](https://wiltonmasca.github.io/WillyGames/aula/)** · **[Panel docente](https://wiltonmasca.github.io/WillyGames/aula/teacher.html)**
+
+La versión de aula guarda el progreso en Supabase y permite elegir mascota sin contraseña en tablets habilitadas por el docente. Consultá [la guía de habilitación, guardado y traslado](AULA.md).
+
+Las instrucciones siguientes corresponden a la versión local anterior, que se conserva en la raíz.
+
 **Versión 14 — 17/11/2026**. Proyecto web del juego WilyGames, con las imágenes integradas en `index.html`.
 
 ## Publicarlo en GitHub Pages
