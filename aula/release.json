@@ -1,16 +1,16 @@
 {
-  "version": "2026-12-01-aula-1",
+  "version": "2026-12-03-wilton-games-1",
   "files": {
-    "index.html": "3c39e6755a46afe47c126440bdd55888acb235a66b081509bea393cca5a9eb7f",
-    "student.html": "3c39e6755a46afe47c126440bdd55888acb235a66b081509bea393cca5a9eb7f",
-    "teacher.html": "b67480fcae41164f5a449c82c0cdcd431411259742fc093701431b92ab5c8c56",
-    "student.js": "d291735494379ab5e87eefeef1ab0a75b60206743f80579364ec9a277d29e451",
-    "teacher.js": "17c2923fa88309750a61d7520f38992e19059dc2f8ae8b19dec0a56d6c633de1",
-    "teacher.css": "cdb3b3eb0f3523655ae01855dbf9e116861ab1ec212a7279054781cf6127b074",
-    "student-sw.js": "e47cad1b5f962ebeb900c560f2ef426ec361bf7fc5d25030ce53eca395ea1c4d",
-    "game.html": "fd36af00e98212675fabf6fbda80eff417f72e9a8f47fc1d5e0edf52fdbe0d6b",
-    "game-bridge.js": "c9fec51e3335228571089361a7c5c04b4c61155855e304d9c5654391c6a3d562",
-    "manifest.webmanifest": "49ff3975c863d802eec61daa6e571245135597d0631a0d884f07f8ae82bccc1b",
+    "index.html": "e2dfe20018bd25fbbad966d57c73ef6f4b0bce252c6ac89dd5cafb0a4d7df285",
+    "student.html": "e2dfe20018bd25fbbad966d57c73ef6f4b0bce252c6ac89dd5cafb0a4d7df285",
+    "teacher.html": "f4db557378c023eb214dd4c32b121008683c5b201b52553fe9714d9c21a8969e",
+    "student.js": "9e5a77a633ddf47f870e44e5540e9edecfa559734da7cebe7e5ef23ad97198fb",
+    "teacher.js": "d276d6e2db7f13075540e12f208b4c66d24b9da6628b2cbf1d85e817928f218f",
+    "teacher.css": "999e7e696b9ccf7c5e6db8512bc2a7f6b17941bed43366ebcbd330e57f566a6f",
+    "student-sw.js": "d52208cc4ad908bbc78027e2a2d9cb2610d93e252e84aef3bdb080487a1a329c",
+    "game.html": "6e6553272cd606bf88622a5764a2f321e22e7d035981231e9d7e278258d60b3a",
+    "game-bridge.js": "d7dda4373a71c4b354be86019f958fa95df7da44b388ae8a0f5d30c51532d3b7",
+    "manifest.webmanifest": "38149472bcc8e8b7949c2d8b09a745064e0aa89386ca970b6c3b0a21d4a58b43",
     "icon.svg": "3f666c6f12e1a5fcdea9f9231518f2b4f5eabc508635c5e5725a7660d8793901"
   }
 }

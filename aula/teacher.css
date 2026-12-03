@@ -25,3 +25,6 @@ input[type="checkbox"]{width:24px;height:24px;min-height:24px;flex:none;accent-c
 .roster-help{margin:8px 0;padding:12px;border-radius:16px;background:#fff}
 .roster-help summary{min-height:32px}
 @media(max-width:480px){.playbar{gap:6px;padding:6px}.playbar button{padding:9px 12px}.playbar #save-status{font-size:14px}.student-shell .toolbar button{font-size:14px;padding:8px 12px}.student-shell main{padding:0 8px}}
+
+/* Early readers use print capitals throughout the classroom shell. */
+body,button,input,select,textarea{ text-transform:uppercase; }
