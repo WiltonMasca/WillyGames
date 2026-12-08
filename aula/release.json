@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-07-wilton-games-4",
+  "version": "2026-12-07-wilton-games-5",
   "files": {
     "index.html": "e2dfe20018bd25fbbad966d57c73ef6f4b0bce252c6ac89dd5cafb0a4d7df285",
     "student.html": "e2dfe20018bd25fbbad966d57c73ef6f4b0bce252c6ac89dd5cafb0a4d7df285",
     "teacher.html": "f4db557378c023eb214dd4c32b121008683c5b201b52553fe9714d9c21a8969e",
-    "student.js": "267bef2410a7bf574ef5b35d14f59750ef69f6d4e51e1ef9fdade62057ebf1b3",
+    "student.js": "888420a4d789eb811958a803985ce377c47acf0684be1669411440bb9cc275fc",
     "teacher.js": "ef9c74614269d546954f53e46fbd501ba790c249ea618d420f82bcba4eebc397",
     "teacher.css": "7140956cb8a0863c97f4c6d1a56b5bd2e102aa4b7b9cf6b819e739effb61e3ec",
-    "student-sw.js": "4f974e86c80bf2f87561940f3a194371a013f269cbe53852d6e0f484a7095599",
+    "student-sw.js": "9faf43960a3564803e61f54d04211c5ff78013e972738b0af54da4eeaa7838fb",
     "game.html": "6e6553272cd606bf88622a5764a2f321e22e7d035981231e9d7e278258d60b3a",
     "game-bridge.js": "fb5d32253a8dd34a342217d8591d10acbe0ebef0d2013fbc610edc3da27549d9",
     "manifest.webmanifest": "38149472bcc8e8b7949c2d8b09a745064e0aa89386ca970b6c3b0a21d4a58b43",
